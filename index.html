@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>paul lemaire</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Glacial Indifference font -->
+  <link href="https://fonts.cdnfonts.com/css/glacial-indifference" rel="stylesheet">
+
+  <style>
+    :root { --black:#000; --white:#fff; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: 'Glacial Indifference', sans-serif;
+      background: var(--white);
+      color: var(--black);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+    }
+    .logo {
+      width: 200px;   /* reduced size for better balance on phone */
+      max-width: 70%;
+      height: auto;
+      margin: 0 auto 24px auto;
+      display: block;
+    }
+    h1 {
+      margin: 0 0 6px 0;
+      font-size: 44px;
+      font-weight: 700;
+      text-transform: lowercase;
+      letter-spacing: 0.3px;
+    }
+    .subtitle {
+      margin: 0 0 28px 0;
+      font-size: 17px;
+      font-weight: 400;
+    }
+    .button {
+      display: block;
+      width: 230px;
+      margin: 10px auto;
+      padding: 12px;
+      font-size: 16px;
+      text-decoration: none;
+      color: var(--white);
+      background: var(--black);
+      border-radius: 8px;
+      transition: opacity .2s ease, transform .06s ease;
+    }
+    .button:hover { opacity: .9; }
+    .button:active { transform: translateY(1px); }
+    .button-group {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="logo.png" alt="Music Collective Amsterdam Logo" class="logo">
+
+    <h1>paul lemaire</h1>
+    <p class="subtitle">voorzitter</p>
+
+    <div class="button-group">
+      <a class="button" href="tel:+31626026356">call</a>
+      <a class="button" href="mailto:info@musiccollectiveamsterdam.com?subject=Contact%20%7C%20Music%20Collective%20Amsterdam&body=Geachte%20heer%20Lemaire%2C%0A%0AIk%20hoop%20dat%20dit%20bericht%20u%20in%20goede%20gezondheid%20bereikt.%0A%0AGraag%20zou%20ik%20met%20u%20in%20contact%20komen%20om%20enkele%20idee%C3%ABn%20en%20mogelijkheden%20te%20bespreken%20rondom%20Music%20Collective%20Amsterdam.%0A%0AMet%20vriendelijke%20groet%2C%0A%0A%5Buw%20naam%5D">email</a>
+      <a class="button" href="https://www.musiccollectiveamsterdam.com" target="_blank">website</a>
+    </div>
+  </div>
+</body>
+</html>
